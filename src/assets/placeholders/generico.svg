@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Espaço reservado para foto">
+  <rect width="900" height="600" fill="#E9E1D4"/>
+  <circle cx="720" cy="108" r="306" fill="#C7D3CB" opacity="0.5"/>
+  <circle cx="135" cy="516" r="234" fill="#8FA79B" opacity="0.2"/>
+
+  <g transform="translate(362 168.00000000000003) scale(2.2)" fill="none" stroke="#16332F" stroke-opacity="0.3" stroke-width="1.7" stroke-linecap="round">
+    <path d="M20 6.5c-4.6 0-6.3-2.2-10.3-2.2C5.2 4.3 3 7.4 3 12.6c0 4.9 1.4 7.6 2.7 12.2 1.1 4 1.2 9.4 3.9 9.4 2.6 0 3.1-4.2 3.9-7.9.7-3.1 1.7-5.1 3.4-5.1"/>
+    <path d="M20 6.5c4.6 0 6.3-2.2 10.3-2.2C34.8 4.3 37 7.4 37 12.6c0 4.9-1.4 7.6-2.7 12.2-1.1 4-1.2 9.4-3.9 9.4-2.6 0-3.1-4.2-3.9-7.9-.7-3.1-1.7-5.1-3.4-5.1"/>
+  </g>
+<text x="450" y="432" text-anchor="middle" font-family="Karla, Helvetica, sans-serif" font-size="20" letter-spacing="3" fill="#5F5A50" opacity="1">FOTO REAL AQUI</text>
+<text x="450" y="455.6842105263158" text-anchor="middle" font-family="Karla, Helvetica, sans-serif" font-size="16" letter-spacing="1" fill="#5F5A50" opacity="0.75">src/assets/foto.jpg</text>
+</svg>
